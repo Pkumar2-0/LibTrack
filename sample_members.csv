@@ -1,0 +1,11 @@
+member_id,name,email,phone,address,membership_type
+STU001,John Doe,john.doe@student.edu,+1-555-0101,123 Main Street,student
+STU002,Jane Smith,jane.smith@student.edu,+1-555-0102,456 Oak Avenue,student
+STU003,Robert Johnson,robert.j@student.edu,+1-555-0103,789 Pine Road,student
+STU004,Emma Davis,emma.davis@student.edu,+1-555-0104,321 Elm Street,student
+STU005,Michael Brown,michael.b@student.edu,+1-555-0105,654 Cedar Lane,student
+FAC001,Dr. Sarah Wilson,sarah.wilson@faculty.edu,+1-555-0201,111 Professor Way,faculty
+FAC002,Dr. James Lee,james.lee@faculty.edu,+1-555-0202,222 Scholar Lane,faculty
+FAC003,Prof. Lisa Anderson,lisa.anderson@faculty.edu,+1-555-0203,333 Academic Drive,faculty
+STAFF001,Maria Garcia,maria.garcia@library.edu,+1-555-0301,444 Library Street,staff
+STAFF002,Tom Martinez,tom.martinez@library.edu,+1-555-0302,555 Archive Road,staff
